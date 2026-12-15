@@ -1,0 +1,23 @@
+{
+  "name": "sky-fighter-3d",
+  "version": "0.1.0",
+  "description": "3D 비행기 슈팅 게임 (시험용)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "esbuild src/entry.js --bundle --format=iife --target=es2020 --outfile=game.js",
+    "watch": "esbuild src/entry.js --bundle --format=iife --target=es2020 --outfile=game.js --watch",
+    "build:runner": "esbuild src/dev/runner.js --bundle --format=iife --target=es2020 --outfile=out/runner.js",
+    "build:breakout": "esbuild src/dev/breakout.js --bundle --format=iife --target=es2020 --outfile=out/breakout.js",
+    "build:shooter": "esbuild src/dev/shooter.js --bundle --format=iife --target=es2020 --outfile=out/shooter.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  },
+  "private": "true"
+}
